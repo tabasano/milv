@@ -1,0 +1,9 @@
+python3 -m venv venv
+source venv/bin/activate
+pip install pymilvus
+pip install milvus-lite
+pip install "pymilvus[model]"
+pip install milvus
+pip install "pymilvus[milvus-lite]"
+python -c "from milvus import default_server; print('milvus-lite OK')"
+python -c "from pymilvus import MilvusClient; print('pymilvus OK')"
